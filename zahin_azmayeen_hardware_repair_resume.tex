@@ -1,0 +1,173 @@
+%-------------------------
+% Resume in Latex
+% Author : Zahin Azmayeen
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItemSimple}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeItem}[2]{
+  \item\small{
+    \textbf{#1}{: #2 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeItemNormal}[2]{
+  \item\small{
+    {#1}{: #2 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItemNormal{\textbf{#1}}{#2}\vspace{-4pt}}
+\newcommand{\projectWithLinkAndTech}[3]{\href{#1}{\textbf{\underline{#2}} $|$ \emph{#3}}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+\begin{center}
+    \textbf{\Huge \scshape Zahin Azmayeen} \\ \vspace{3pt}
+    \textbf{Hardware Repair \& Electronics Technician} \\ \vspace{3pt}
+    Roskilde, Denmark \\
+    \href{tel:+4550270149}{+45 50 27 01 49} $|$
+    \href{mailto:zahin06@gmail.com}{zahin06@gmail.com} $|$
+    \href{https://permafrost06.com}{permafrost06.com} $|$
+    \href{https://github.com/permafrost06}{github.com/permafrost06}
+\end{center}
+
+\section{Profile}
+\small{Hardware repair technician with hands-on experience diagnosing computer faults, repairing desktop and laptop motherboards, and resolving software issues. Skilled in PCB troubleshooting, microsoldering, and trace repair, with a background in software engineering, networking, and custom electronics.}
+
+\section{Experience}
+\resumeSubHeadingListStart
+\resumeProjectHeading{\textbf{Computer \& Laptop Repair Technician}}{3 months}
+\resumeItemListStart
+\resumeItemSimple{Diagnosed desktop and laptop hardware faults and repaired motherboards.}
+\resumeItemSimple{Troubleshot and resolved software issues, providing technical assistance to customers.}
+\resumeItemSimple{Assisted customers with repair enquiries and handled payments and receipts.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}, itemsep=3pt]
+\small
+\item \textbf{Hardware repair:} Desktop and laptop diagnostics; motherboard and PCB repair; microsoldering; trace repair; schematic and boardview reading.
+\item \textbf{Systems \& recovery:} Windows, Linux, macOS, and Android installation and configuration; BIOS/UEFI configuration; firmware flashing; driver installation; malware removal; performance optimization; peripheral troubleshooting.
+\item \textbf{Data \& storage:} Backup, recovery, and migration; disk partitioning, formatting, and cloning; system restoration and factory resets.
+\item \textbf{Networking:} Network and Wi-Fi setup and troubleshooting; IP addressing and subnetting; DHCP and DNS configuration; router and switch configuration; network file sharing; Ethernet cable termination and testing.
+\item \textbf{Electronics \& automation:} Custom PCB design; ESP32, Raspberry Pi, and Arduino; 3D modeling and printing; scripting and custom software development.
+\end{itemize}
+
+\section{Electronics \& Technical Projects}
+\resumeSubHeadingListStart
+\resumeSubItem{Custom wireless mechanical keyboard}{Designed the PCB, developed firmware, and created a 3D-printed enclosure.}
+\resumeSubItem{Networking homelab}{Configured Proxmox virtualization, virtual machines, service containers, an IP KVM, a file server, and a VPN server; experimented with Kubernetes.}
+\resumeSubItem{Embedded systems}{Built ESP32-based wireless sensor networks and worked on Raspberry Pi, Arduino, and microcontroller projects.}
+\resumeSubItem{Audio equipment}{Hands-on audio equipment repair.}
+\resumeSubHeadingListEnd
+
+\section{Additional Experience}
+\begin{itemize}[leftmargin=0.15in, label={}, itemsep=3pt]
+\small
+\item \textbf{Software Engineer --- Dotcamp} \hfill Mar. 2023 -- Jun. 2026
+\item \textbf{Freelance Software Engineer} \hfill Jan. 2021 -- Present
+\end{itemize}
+
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading{Shahjalal University of Science and Technology}{Bangladesh}
+{BSc in Oceanography}{Feb. 2017 -- Jan. 2021}
+\resumeSubHeadingListEnd
+\end{document}
