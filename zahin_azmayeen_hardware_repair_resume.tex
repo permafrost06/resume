@@ -40,12 +40,8 @@
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 
-% Adjust margins
-\addtolength{\oddsidemargin}{-0.5in}
-\addtolength{\evensidemargin}{-0.5in}
-\addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.5in}
-\addtolength{\textheight}{1.0in}
+% Equal page margins; center the resume vertically in the available space.
+\usepackage[margin=0.5in]{geometry}
 
 \urlstyle{same}
 
@@ -118,6 +114,8 @@
 
 
 \begin{document}
+\vspace*{\fill}
+\vspace*{-12pt}
 \noindent
 \begin{minipage}[c]{0.73\textwidth}
     \textbf{\Huge Zahin Azmayeen} \\[5pt]
@@ -132,8 +130,8 @@
 \end{minipage}
 
 
-\section{Profile}
-\small{Hardware repair technician with hands-on experience diagnosing computer faults, repairing desktop and laptop motherboards, and resolving software issues. Skilled in PCB troubleshooting, microsoldering, and trace repair, with a background in software engineering, networking, and custom electronics.}
+\section{About Me}
+\small{I've been taking things apart and putting them back together since I was a child. Getting a technician to fix our family computer was expensive. So, I learned to set up Windows and fix all sorts of software issues. I became a professional programmer - specializing in optimization. But I couldn't fix when hardware broke. So, I started learning about electronics - how circuits work, how I can fix them, how can I design them. I can now design PCBs and do microsoldering, IC and chip replacement, and trace repair. I'm very interested in building my own tools to help me in my work - I've done that for my software work before and now, I want to do it as a hardware engineer. As a very technical person, in my spare time, I watch the technical sport of Formula1 racing. I'm a very friendly and communicative person. I'm eager to learn and I learn fast.}
 
 \section{Experience}
 \resumeSubHeadingListStart
@@ -146,7 +144,7 @@
 \resumeSubHeadingListEnd
 
 \section{Technical Skills}
-\begin{itemize}[leftmargin=0.15in, label={}, itemsep=3pt]
+\begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt]
 \small
 \item \textbf{Hardware repair:} Desktop and laptop diagnostics; motherboard and PCB repair; microsoldering; trace repair; schematic and boardview reading.
 \item \textbf{Systems \& recovery:} Windows, Linux, macOS, and Android installation and configuration; BIOS/UEFI configuration; firmware flashing; driver installation; malware removal; performance optimization; peripheral troubleshooting.
@@ -156,15 +154,15 @@
 \end{itemize}
 
 \section{Electronics \& Technical Projects}
-\resumeSubHeadingListStart
-\resumeSubItem{Custom wireless mechanical keyboard}{Designed the PCB, developed firmware, and created a 3D-printed enclosure.}
-\resumeSubItem{Networking homelab}{Configured Proxmox virtualization, virtual machines, service containers, an IP KVM, a file server, and a VPN server; experimented with Kubernetes.}
-\resumeSubItem{Embedded systems}{Built ESP32-based wireless sensor networks and worked on Raspberry Pi, Arduino, and microcontroller projects.}
-\resumeSubItem{Audio equipment}{Hands-on audio equipment repair.}
-\resumeSubHeadingListEnd
+\begin{itemize}[leftmargin=0.15in, label={}, itemsep=2pt, parsep=0pt]
+\item \small{\textbf{Custom wireless mechanical keyboard}: Designed the PCB, developed firmware, and created a 3D-printed enclosure.}
+\item \small{\textbf{Networking homelab}: Configured Proxmox virtualization, virtual machines, service containers, an IP KVM, a file server, and a VPN server; experimented with Kubernetes.}
+\item \small{\textbf{Embedded systems}: Built ESP32-based wireless sensor networks and worked on Raspberry Pi, Arduino, and microcontroller projects.}
+\item \small{\textbf{Audio equipment}: Hands-on audio equipment repair.}
+\end{itemize}
 
 \section{Additional Experience}
-\begin{itemize}[leftmargin=0.15in, label={}, itemsep=3pt]
+\begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt]
 \small
 \item \textbf{Software Engineer --- Dotcamp} \hfill Mar. 2023 -- Jun. 2026
 \item \textbf{Freelance Software Engineer} \hfill Jan. 2021 -- Present
@@ -175,4 +173,5 @@
 \resumeSubheading{Shahjalal University of Science and Technology}{Bangladesh}
 {BSc in Oceanography}{Feb. 2017 -- Jan. 2021}
 \resumeSubHeadingListEnd
+\vspace*{\fill}
 \end{document}
